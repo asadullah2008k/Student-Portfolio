@@ -1,2 +1,4 @@
 Student Portfolio
 Name: Asadullah
+Department: CS
+Semester: 1st
